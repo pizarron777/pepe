@@ -1,0 +1,20 @@
+<script>
+  const userBubble = document.getElementById('userBubble');
+  const userMenu = document.getElementById('userMenu');
+
+  userBubble.addEventListener('click', () => {
+    userMenu.style.display = userMenu.style.display === 'block' ? 'none' : 'block';
+  });
+
+  window.addEventListener('click', (e) => {
+    if (!userBubble.contains(e.target)) {
+      userMenu.style.display = 'none';
+    }
+  });
+
+  // Opcional: mostrar inicial del usuario desde tu base de datos
+  const userInitial = document.getElementById('userInitial');
+  // Supongamos que tienes una variable JS con el nombre
+  const username = "Locux"; 
+  userInitial.textContent = username.charAt(0).toUpperCase();
+</script>
